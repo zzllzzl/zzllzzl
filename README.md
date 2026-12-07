@@ -3,9 +3,9 @@
 
 
 
-- ⚡  I graduated from HZAU in 2024, majoring in Data Science and Big Data Technology from the School of Computer Science
-- 🌱 I am currently pursuing my Master’s degree in Statistics at the University of Illinois at Urbana-Champaign
-- 📫 Contact me via 1071970980@
+- ⚡  I graduated from HZAU in 2026, majoring in Bioinformatics.
+- 🌱  I am currently pursuing my Master’s degree in Genetics at Zhejiang University.
+- 📫 Contact me  1071970980@qq.com
 <br>
 
  
