@@ -1,11 +1,11 @@
-# Hi there, my name is Jinhong Zhu, you can call me Esther too! <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px">
+# Hi there, my name is Zhao Long! <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px">
 
 
 
 
-- ⚡  I graduated from Central South University in 2024, majoring in Data Science and Big Data Technology from the School of Computer Science
+- ⚡  I graduated from HZAU in 2024, majoring in Data Science and Big Data Technology from the School of Computer Science
 - 🌱 I am currently pursuing my Master’s degree in Statistics at the University of Illinois at Urbana-Champaign
-- 📫 Contact me via jinhongzhu0217@163.com
+- 📫 Contact me via 1071970980@
 <br>
 
  
